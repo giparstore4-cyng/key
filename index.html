@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Kyran & Sang Kakak Kelas 9</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #fee0e8 0%, #ffe6ed 100%);
+            font-family: 'Segoe UI', 'Poppins', 'Quicksand', system-ui, -apple-system, sans-serif;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            max-width: 600px;
+            width: 100%;
+            background: rgba(255, 250, 245, 0.96);
+            backdrop-filter: blur(2px);
+            border-radius: 56px;
+            box-shadow: 0 30px 45px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(255,215,215,0.5);
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .hero {
+            background: #ffb7c5;
+            padding: 30px 20px 20px;
+            text-align: center;
+            color: #3a2c2f;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+            text-shadow: 2px 2px 0 #ffe0e7;
+        }
+
+        .hero .badge {
+            background: #fff0f3;
+            display: inline-block;
+            padding: 8px 18px;
+            border-radius: 40px;
+            margin-top: 12px;
+            font-weight: 500;
+            font-size: 0.9rem;
+            color: #b15462;
+            box-shadow: inset 0 1px 2px #fff8, 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .content {
+            padding: 28px 24px 32px;
+        }
+
+        .story {
+            background: #fffafc;
+            border-radius: 36px;
+            padding: 22px;
+            margin-bottom: 28px;
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.05);
+            border: 1px solid #ffd9e2;
+        }
+
+        .story p {
+            font-size: 1.05rem;
+            line-height: 1.55;
+            margin-bottom: 15px;
+            color: #2c1e22;
+        }
+
+        .story .quote {
+            font-style: italic;
+            border-left: 4px solid #ff94aa;
+            padding-left: 18px;
+            margin: 20px 0 10px;
+            color: #a14556;
+        }
+
+        .audio-section {
+            background: #fef4f7;
+            border-radius: 48px;
+            padding: 18px 20px;
+            margin-bottom: 20px;
+        }
+
+        .audio-title {
+            font-weight: 600;
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #b34458;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 15px 0 10px;
+        }
+
+        button {
+            background: #ffe1e8;
+            border: none;
+            padding: 12px 18px;
+            border-radius: 60px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: #8b3e4e;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            flex: 1 0 auto;
+            justify-content: center;
+        }
+
+        button.primary {
+            background: #d46b80;
+            color: white;
+            box-shadow: 0 5px 12px rgba(180, 70, 90, 0.3);
+        }
+
+        button.primary:hover {
+            background: #c25a6e;
+            transform: scale(0.97);
+        }
+
+        button:hover {
+            background: #ffcdd8;
+            transform: translateY(-2px);
+        }
+
+        .record-status {
+            font-size: 0.8rem;
+            color: #bf7a8a;
+            margin-top: 10px;
+            font-style: italic;
+        }
+
+        audio {
+            width: 100%;
+            margin-top: 12px;
+            border-radius: 40px;
+        }
+
+        .music-player {
+            background: #fff0f0;
+            border-radius: 40px;
+            padding: 12px 18px;
+            margin-top: 5px;
+        }
+
+        .footer-note {
+            text-align: center;
+            font-size: 0.7rem;
+            color: #ce8f9c;
+            margin-top: 24px;
+            border-top: 1px solid #ffd9e2;
+            padding-top: 20px;
+        }
+
+        @media (max-width: 500px) {
+            .hero h1 { font-size: 2.2rem; }
+            .story p { font-size: 0.95rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="hero">
+        <h1>✨ Kyran ✨</h1>
+        <div class="badge">💗 8 bulan penuh cerita 💗</div>
+        <div style="font-size: 0.9rem; margin-top: 10px;">kelas 7 · dekat dengan kakak kelas 9</div>
+    </div>
+    <div class="content">
+        <div class="story">
+            <p>🌸 <strong>Kyran</strong>, gadis kelas 7 yang ceria dan hangat. Selama 8 bulan terakhir, hatinya dekat dengan seorang kakak kelas 9. Tanpa perlu menyebut nama, siapa pun tahu bahwa ada ikatan istimewa yang tumbuh.</p>
+            <p>🌙 Dari saling bertukar senyum di lorong sekolah, membantu tugas, hingga cerita larut malam — semuanya terukir lembut. Kedekatan itu bukan tentang label, tapi tentang rasa aman dan tawa yang sama.</p>
+            <div class="quote">“Delapan bulan bukan waktu singkat, tapi rasanya baru kemarin kita mulai bicara. Terima kasih untuk setiap ‘kamu pasti bisa’ dan segala kehangatan.” — Kyran</div>
+            <p>🍂 Hari ini, Kyran masih menyimpan semua kenangan manis itu. Biarlah waktu yang menjawab, tetapi 8 bulan terasa begitu nyata dan berharga.</p>
+        </div>
+
+        <!-- Bagian Suara Pembaca (Laki-laki, Lembut, Adem) -->
+        <div class="audio-section">
+            <div class="audio-title">
+                🎙️ Suara pembaca (laki-laki, lembut & tenang)
+            </div>
+            <p style="font-size: 0.85rem; margin-bottom: 12px;">✨ Pilih salah satu cara di bawah untuk mendengar cerita dibacakan dengan suara laki-laki yang adem. ✨</p>
+            
+            <div class="btn-group">
+                <button id="ttsLembut" class="primary">🔊 Bacakan dengan suara laki-laki (bawaan)</button>
+            </div>
+            <div style="font-size: 0.75rem; background: #ffeef2; padding: 8px 12px; border-radius: 30px;">
+                💡 *Suara bawaan browser mungkin ada yang dari Google. Untuk suara non-Google, coba tombol REKAM SUARA ASLI di bawah.*
+            </div>
+            
+            <!-- Rekam suara asli (bisa diisi suara laki-laki yang lembut) -->
+            <div style="margin-top: 20px;">
+                <div class="audio-title" style="font-size: 1rem;">🎤 Rekam suara asli (bukan dari Google)</div>
+                <div class="btn-group">
+                    <button id="startRecord">🎙️ Mulai Rekam (suara laki-laki)</button>
+                    <button id="stopRecord" disabled>⏹️ Hentikan & Simpan</button>
+                    <button id="playRecorded" disabled>▶️ Putar rekaman</button>
+                </div>
+                <div id="recordStatus" class="record-status">Status: Belum ada rekaman. Klik "Mulai Rekam", ucapkan cerita dengan suara lembut laki-laki.</div>
+                <audio id="recordedAudio" controls style="display: none;"></audio>
+                <div style="margin-top: 12px;">
+                    <label style="font-size:0.8rem;">📄 Teks yang bisa dibacakan (suara lembut):</label>
+                    <textarea id="voiceScript" rows="3" style="width:100%; border-radius:24px; border:1px solid #ffc0cb; padding:12px; margin-top:6px; background:#fffafb;">Halo, Kyran. Delapan bulan bukan waktu yang singgal. Setiap hari bersamamu terasa seperti hadiah. Aku hanya ingin kamu tahu, kamu sangat berarti. Terima kasih sudah menjadi bagian dari cerita indah ini.</textarea>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lagu Intro Sempurna -->
+        <div class="music-player">
+            <div class="audio-title">
+                🎵 Lagu intro “Sempurna”
+            </div>
+            <p style="font-size:0.8rem; margin-bottom: 8px;">Andra and The Backbone - Sempurna (potongan intro)</p>
+            <!-- Embed YouTube (resmi) untuk lagu Sempurna, mode intro -->
+            <div style="border-radius: 30px; overflow: hidden; margin-top: 8px;">
+                <iframe width="100%" height="180" src="https://www.youtube.com/embed/7jG4Ewz6p_k?start=0&autoplay=0&modestbranding=1&rel=0" title="Sempurna - Andra and The Backbone" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border-radius: 24px;"></iframe>
+            </div>
+            <p style="font-size:0.7rem; margin-top: 10px; text-align:center;">🎧 Putar lagu ini untuk suasana yang lebih hangat</p>
+        </div>
+
+        <div class="footer-note">
+            🌼 Untuk Kyran — dari seseorang yang tidak perlu disebut nama. 🌼
+        </div>
+    </div>
+</div>
+
+<script>
+    // ---- TEXT TO SPEECH (suara laki-laki, lembut, non-Google sebisa mungkin) ----
+    const ttsButton = document.getElementById('ttsLembut');
+    // Teks yang dibacakan sesuai dengan cerita Kyran (puitis dan manis)
+    const storyText = `Kyran, gadis kelas tujuh yang ceria. Selama delapan bulan, kamu dekat dengan kakak kelas sembilan. 
+    Tanpa menyebut namanya, setiap orang bisa merasakan bahwa ada ikatan yang tulus. 
+    Delapan bulan penuh senyum, perhatian kecil, dan kebersamaan yang hangat. 
+    Kyran, semoga kedekatan ini menjadi kenangan yang paling indah dalam hidupmu.`;
+
+    function getMaleVoice() {
+        return new Promise((resolve) => {
+            let voices = speechSynthesis.getVoices();
+            if (voices.length) {
+                // Cari voice laki-laki bahasa Indonesia, atau bahasa Inggris dengan suara rendah/lembut
+                let preferred = voices.find(voice => voice.lang.includes('id') && voice.name.toLowerCase().includes('male'));
+                if (!preferred) preferred = voices.find(voice => voice.lang.includes('en') && voice.name.toLowerCase().includes('male') && (voice.name.toLowerCase().includes('google') === false));
+                if (!preferred) preferred = voices.find(voice => voice.name.toLowerCase().includes('male') || voice.name.includes('Male'));
+                if (!preferred) preferred = voices[0];
+                resolve(preferred);
+            } else {
+                speechSynthesis.addEventListener('voiceschanged', () => {
+                    let newVoices = speechSynthesis.getVoices();
+                    let male = newVoices.find(v => v.lang.includes('id') && v.name.toLowerCase().includes('male'));
+                    if (!male) male = newVoices.find(v => v.name.toLowerCase().includes('male'));
+                    resolve(male || newVoices[0]);
+                });
+            }
+        });
+    }
+
+    ttsButton.addEventListener('click', async () => {
+        const utterance = new SpeechSynthesisUtterance(storyText);
+        utterance.rate = 0.9;
+        utterance.pitch = 0.85;
+        utterance.volume = 1;
+        const maleVoice = await getMaleVoice();
+        if (maleVoice) utterance.voice = maleVoice;
+        speechSynthesis.cancel(); // hentikan yang sedang berjalan
+        speechSynthesis.speak(utterance);
+    });
+
+    // ---- REKAM SUARA ASLI (bisa diisi suara laki-laki yang lembut, bukan dari Google) ----
+    let mediaRecorder;
+    let audioChunks = [];
+    let recordedBlob = null;
+    const startBtn = document.getElementById('startRecord');
+    const stopBtn = document.getElementById('stopRecord');
+    const playBtn = document.getElementById('playRecorded');
+    const recordStatus = document.getElementById('recordStatus');
+    const recordedAudio = document.getElementById('recordedAudio');
+
+    startBtn.addEventListener('click', async () => {
+        try {
+            const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+            mediaRecorder = new MediaRecorder(stream);
+            audioChunks = [];
+            mediaRecorder.ondataavailable = event => {
+                audioChunks.push(event.data);
+            };
+            mediaRecorder.onstop = () => {
+                recordedBlob = new Blob(audioChunks, { type: 'audio/wav' });
+                const audioUrl = URL.createObjectURL(recordedBlob);
+                recordedAudio.src = audioUrl;
+                recordedAudio.style.display = 'block';
+                playBtn.disabled = false;
+                recordStatus.innerHTML = '✅ Rekaman tersimpan! Klik "Putar rekaman" untuk mendengar suara lembut laki-laki yang sudah diisi.';
+                // Hentikan semua track microphone
+                stream.getTracks().forEach(track => track.stop());
+            };
+            mediaRecorder.start();
+            startBtn.disabled = true;
+            stopBtn.disabled = false;
+            recordStatus.innerHTML = '🔴 Sedang merekam... Bicarakan teks di atas dengan suara laki-laki yang lembut, adem, tenang. Klik "Hentikan" selesai.';
+        } catch (err) {
+            recordStatus.innerHTML = '❌ Ijin mikrofon ditolak. Tidak bisa merekam.';
+            console.error(err);
+        }
+    });
+
+    stopBtn.addEventListener('click', () => {
+        if (mediaRecorder && mediaRecorder.state === 'recording') {
+            mediaRecorder.stop();
+            startBtn.disabled = false;
+            stopBtn.disabled = true;
+            recordStatus.innerHTML = '✅ Rekaman selesai. Sekarang kamu punya suara asli (bukan Google).';
+        }
+    });
+
+    playBtn.addEventListener('click', () => {
+        if (recordedBlob) {
+            recordedAudio.play();
+        } else {
+            alert('Belum ada rekaman. Rekam dulu ya.');
+        }
+    });
+
+    // Tambahan agar script TTS tidak error dengan voices yang dinamis
+    if (typeof speechSynthesis !== 'undefined') {
+        speechSynthesis.getVoices();
+    }
+</script>
+</body>
+</html>
